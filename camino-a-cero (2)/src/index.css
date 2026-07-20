@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  
+  --color-canvas-outer: #F3F5F9;
+  --color-canvas-inner: #FFFFFF;
+  
+  --color-brand-primary: #3B52F6;
+  --color-brand-primary-hover: #2540E4;
+  --color-brand-primary-contrast: #FFFFFF;
+  
+  --color-text-heading: #111827;
+  --color-text-body: #374151;
+  --color-text-muted: #9CA3AF;
+  
+  --color-accent-success: #10B981;
+  --color-accent-warning: #F59E0B;
+  --color-accent-danger: #EF4444;
+  --color-accent-info: #06B6D4;
+  
+  --color-pastel-blue: #E0E7FF;
+  --color-pastel-purple: #EDE9FE;
+  --color-pastel-green: #D1FAE5;
+  --color-pastel-red: #FEE2E2;
+  --color-pastel-cyan: #E0F2FE;
+  --color-pastel-yellow: #FEF3C7;
+  
+  --shadow-pronounced: 0 20px 25px -5px rgba(0, 0, 0, 0.03), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+  --shadow-card-default: 0 4px 6px -1px rgba(0, 0, 0, 0.01), 0 2px 4px -1px rgba(0, 0, 0, 0.01);
+}
+
+body {
+  background-color: #F3F5F9;
+  color: #374151;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom transitions and scrollbars for modern dashboard feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D1D5DB;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+

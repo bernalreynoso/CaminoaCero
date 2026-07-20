@@ -1,0 +1,6 @@
+{
+  "name": "Camino a Cero",
+  "description": "Dashboard para la gestión de deudas, gastos e ingresos con proyección de libertad financiera y el Soft Clean Dashboard System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
